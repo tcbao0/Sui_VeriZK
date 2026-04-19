@@ -1,0 +1,29 @@
+{
+  "name": "desci-hub",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "relayer",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:relayer": "cd relayer && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:relayer": "cd relayer && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "setup:demo-reviewers": "node scripts/generate_demo_reviewers.js --count 5 --write-env",
+    "test": "npm run test:contract && npm run test:relayer && npm run test:frontend",
+    "test:contract": "cd contracts && cargo test",
+    "test:relayer": "cd relayer && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "deploy:contract": "cd contracts && ./deploy.sh",
+    "setup:zk": "cd zk && ./setup.sh"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

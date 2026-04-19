@@ -1,0 +1,23 @@
+{
+  "networks": {
+    "devnet": {
+      "url": "https://rpc.devnet.sui.io:443",
+      "wsUrl": "wss://rpc.devnet.sui.io:443/websocket"
+    },
+    "testnet": {
+      "url": "https://rpc.testnet.sui.io:443",
+      "wsUrl": "wss://rpc.testnet.sui.io:443/websocket"
+    },
+    "mainnet": {
+      "url": "https://rpc.mainnet.sui.io:443",
+      "wsUrl": "wss://rpc.mainnet.sui.io:443/websocket"
+    }
+  },
+  "package": {
+    "name": "desci_hub",
+    "build": {
+      "devMode": true,
+      "skipFetchLatestGitDeps": true
+    }
+  }
+}

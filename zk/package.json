@@ -1,0 +1,30 @@
+{
+  "name": "desci-hub-zk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "node ./scripts/compile_circuit.js",
+    "setup": "snarkjs groth16 setup ./build/reviewer_auth.r1cs ./build/pot12_final.ptau ./build/reviewer_auth_0000.zkey",
+    "contribute": "snarkjs zkey contribute ./build/reviewer_auth_0000.zkey ./build/reviewer_auth_final.zkey --name=\"DeSciHub setup\" -v",
+    "export-vkey": "snarkjs zkey export verificationkey ./build/reviewer_auth_final.zkey ./build/verification_key.json",
+    "witness": "node ./build/reviewer_auth_js/generate_witness.js ./build/reviewer_auth_js/reviewer_auth.wasm ./build/input.json ./build/witness.wtns",
+    "prove": "snarkjs groth16 prove ./build/reviewer_auth_final.zkey ./build/witness.wtns ./build/proof.json ./build/public.json",
+    "verify": "snarkjs groth16 verify ./build/verification_key.json ./build/public.json ./build/proof.json",
+    "generate-inputs": "node scripts/generate_merkle_inputs.js",
+    "export-calldata": "node scripts/export_calldata.js",
+    "sync:frontend": "node scripts/sync_frontend_artifacts.js",
+    "test": "node scripts/test_proof.js",
+    "all": "npm run compile && npm run setup && npm run contribute && npm run export-vkey && npm run generate-inputs"
+  },
+  "dependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "ffjavascript": "^0.3.1",
+    "js-sha3": "^0.9.3",
+    "snarkjs": "^0.7.4"
+  },
+  "devDependencies": {
+    "circom_runtime": "^0.1.24",
+    "circom2": "^0.2.22"
+  }
+}

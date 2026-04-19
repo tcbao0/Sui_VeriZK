@@ -1,0 +1,7 @@
+# Place ZK build artifacts here after running ./setup_zk.sh:
+#
+# - reviewer_auth.wasm          (from reviewer_auth_js/)
+# - reviewer_auth_final.zkey    (proving key)
+# - verification_key.json       (verification key)
+#
+# These files are needed by the frontend to generate ZK proofs.

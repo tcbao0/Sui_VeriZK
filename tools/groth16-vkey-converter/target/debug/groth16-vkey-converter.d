@@ -1,0 +1,1 @@
+C:\Users\ADMIN\OneDrive-VNU-HCMUS\Desktop\tcbaoo\Sui\DeSciHub\tools\groth16-vkey-converter\target\debug\groth16-vkey-converter.exe: C:\Users\ADMIN\OneDrive-VNU-HCMUS\Desktop\tcbaoo\Sui\DeSciHub\tools\groth16-vkey-converter\src\main.rs
