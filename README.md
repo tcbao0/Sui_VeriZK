@@ -1,6 +1,6 @@
-# ============================================
-# DeSciHub - Decentralized Scientific Hub
-# ============================================
+# =========================================
+# VeriZK - Decentralized Scientific Hub
+# =========================================
 # Zero-Knowledge Anonymous Peer Review System on Sui Blockchain
 
 ## Project Structure
